@@ -1,0 +1,58 @@
+
+body {
+  background-color: #f8f9fa;
+  color: #333333;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #264653;
+  color: #ffffff;
+  padding: 20px;
+}
+
+nav {
+  background-color: #2a9d8f;
+  padding: 10px;
+}
+
+
+
+footer {
+  background-color: #6c757d;
+  font-size: 14px;
+  padding: 40px 20px;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+section > p {
+  font-size: 18px;
+}
+
+
+
+
+
+#smjerovi article {
+  border-left: 4px solid #e76f51;
+  padding-left: 12px;
+}
+
+a[target="_blank"] {
+  color: #e76f51;
+  font-weight: bold;
+}
+    
+
+
+
+
+
+ 
+
